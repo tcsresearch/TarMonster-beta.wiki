@@ -7,13 +7,17 @@ The program is comprised of <i> functions</i>, <i>libraries</i>, <i>configuratio
 
 ***
 
-Lets define each of these types of code: <br>
-<ul>
-<li> <u> Functions</u>: A reusable set of code designed for use within a single program.
-<li> <u> Libraries</u>: A reusable set of code designed for use across multiple programs.
-<li> <u> Configuration Files</u>: A series of stored settings that control how a program operates.
-<li> <u> Sourcing</u>: Reading a configuration file for use within a program.
-<li> <u> Function Calls</u>: Telling the program to run a function.
+### Code Types
+
+#### Functions: <h5> &emsp; A reusable set of code designed for use within a single program. </h5>
+
+#### Libraries: <h5> &emsp; A reusable set of code designed for use across multiple programs. </h5>
+
+#### Configuration Files: <h5> &emsp; A series of stored settings that control how a program operates. </h5>
+
+#### Sourcing: <h5> &emsp; Reading a configuration file for use within a program. </h5>
+
+#### Function Calls: <h5> &emsp; Telling the program to run a function. </h5>
 </ul>
 <br>
 
