@@ -1,6 +1,3 @@
-### Program Architecture
-
-***
 TarMonster is written in BASH.
 <br>
 The program is comprised of <i> functions</i>, <i>libraries</i>, <i>configuration files</i>, and the main program itself, which primarily consists of <i>sourcing</i> and <i>function calls</i>. 
