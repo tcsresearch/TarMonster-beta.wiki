@@ -7,18 +7,18 @@ The program is comprised of <i> functions</i>, <i>libraries</i>, <i>configuratio
 
 ***
 
-### Code Types
+### <u>Code Types</u>
 
-#### Functions: <h5> &emsp; A reusable set of code designed for use within a single program. </h5>
+#### Functions: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ``  A reusable set of code designed for use within a single program. ``
 
-#### Libraries: <h5> &emsp; A reusable set of code designed for use across multiple programs. </h5>
+#### Libraries: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; ``  A reusable set of code designed for use across multiple programs. ``
 
-#### Configuration Files: <h5> &emsp; A series of stored settings that control how a program operates. </h5>
+#### Configuration Files:  &emsp;&nbsp;&nbsp; `` A series of stored settings that control how a program operates. ``
 
-#### Sourcing: <h5> &emsp; Reading a configuration file for use within a program. </h5>
+#### Sourcing:  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; `` Reading a configuration file for use within a program. ``
 
-#### Function Calls: <h5> &emsp; Telling the program to run a function. </h5>
-</ul>
+#### Function Calls: &emsp;&emsp;&emsp;&nbsp;&nbsp; `` Telling the program to run a function. ``
+
 <br>
 
 ***
