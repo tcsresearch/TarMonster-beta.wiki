@@ -1,7 +1,12 @@
+
+***
 TarMonster is written in BASH.
 <br>
 The program is comprised of <i> functions</i>, <i>libraries</i>, <i>configuration files</i>, and the main program itself, which primarily consists of <i>sourcing</i> and <i>function calls</i>. 
 <br>
+
+***
+
 Lets define each of these types of code: <br>
 <ul>
 <li> <u> Functions</u>: A reusable set of code designed for use within a single program.
@@ -11,3 +16,5 @@ Lets define each of these types of code: <br>
 <li> <u> Function Calls</u>: Telling the program to run a function.
 </ul>
 <br>
+
+***
