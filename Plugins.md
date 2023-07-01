@@ -1,8 +1,5 @@
-### Plugins For TarMonster
-
-***
 <u> What Are Plugins? </u> <br>
-Plugins extend core functionality of TarMonster with extra features and configurations for various applications, such as EspoCRM.
+&nbsp;&nbsp;&nbsp; Plugins extend core functionality of TarMonster with extra features and configurations for various applications, such as EspoCRM.
 <br>
 
 ***
