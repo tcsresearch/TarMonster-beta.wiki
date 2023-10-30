@@ -14,11 +14,18 @@
 
 ### <u> Plugins Needing Development </u> <br>
 <ul>
-<li> Apache2 (httpd)
+<li> WebRoot
 <li> PhpMyAdmin
 <li> phpSysInfo
-<li> User Folders
-<li> WordPress
+<li> UserFolders
+<li> WordPress (No Folder Yet)
 <li> rpmbuild Folder For Fedora
 </ul>
 <br>
+
+### <u> Notes Regarding Plugins </u> <br>
+<ul> 
+<li> Use the same codebase for folders & apps, with variances in vars and config files.
+</ul>
+<br>
+
